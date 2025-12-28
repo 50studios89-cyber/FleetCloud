@@ -1,0 +1,7 @@
+project_id = "zgonueipgkhtetsxlruq"
+
+[functions.create-company]
+verify_jwt = false
+
+[functions.generate-site-data]
+verify_jwt = false
